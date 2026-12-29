@@ -1,0 +1,68 @@
+def strlen(str):
+    counter = 0
+    while str[counter:]:
+        counter+=1
+     return counter
+
+def strrev(str):
+    rstr=""
+    l=pooja(str)
+    while l>0:
+        rstr=rstr+str[l-1]
+        l=l-1
+    return rstr
+
+def strcat(str1,str2):
+    return(str1+str2)
+
+def strcmp(st1,st2):
+    if st1==st2:
+        print(" BOTH STRINGS ARE SAME ")
+    elif str1>str2:
+        print(str1+" comes after"+str2+ "in the dictionary")
+    else:
+        print(str1+"comes before"+str2+"in the dictionary")
+
+
+print(" ")
+print(" START ")
+print("")
+print(" 1. STRING LENGTH  ")
+print(" 2. REVERSE A STRING ")
+print(" 3. CONCATENATE THE TWO STRINGS ")
+print(" 4. COMPARE THE TWO strings ")
+print(" 5. EXIT THE PROGRAM ")
+print("")
+
+while(1):
+    print("")
+    n=int(input(" ENTER YOUR CHOICE (1-5) : "))
+    
+    if n==1:
+        str=input(" ENTER THE STRING :")
+        print(" STRING LENGTH : ",pooja(str))
+        
+    elif n==2:
+        str=input(" ENTER THE STRING :")
+        print(" REVERSED STRING IS :",strrev(str))
+
+    elif n==3:
+        str1=input(" ENTER THE FIRST STRING :")
+        str2=input(" ENTER THE SECOND STRING :")
+        print(" THE CONCATENATE STRING IS ",strcat(str1,str2))
+
+    elif n==4:
+        str1=input(" ENTER THE FIRST STRING :")
+        str2=input(" ENTER THE SECOND STRING :")
+        print(" THE COMPARED STRING IS : ",strcmp(st1,st2))
+
+    elif n==5:
+        print(" EXIT ")
+        break
+
+    else:
+        print(" INVALID INPUT ")
+        
+        
+   
+
