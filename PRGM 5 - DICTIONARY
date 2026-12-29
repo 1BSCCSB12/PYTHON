@@ -1,0 +1,27 @@
+stu = {" NAME " : "POOJA", " ROLL_NO " : 78, " AGE " : 19, " MARK " : 99 }
+print(" STUDENT DETAILS : ",stu)
+print(" ")
+
+print(" STUDENT NAME : ", stu[" NAME "])
+stu[" CITY " ] = "CBE"
+print(" \n After Adding City : ",stu)
+
+stu[" MARKS "] = 100
+print(" \n Mark after updating : ",stu)
+
+stu.pop(" AGE ")
+print(" \n Age after deleting : ",stu)
+
+print(" \n KEYS : ",stu.keys())
+print(" \n VALUES : ",stu.values())
+print(" \n ITEMS : ",stu.items())
+print(" \n LENGTH : ",len(stu))
+
+print(" \n IS NAME PRESENT ? "," NAME " in stu)
+print(" ")
+new_stu = stu.copy()
+print(" \n COPIED DICTIONARY ")
+print(new_stu)
+
+new_stu.clear()
+print(" \n After clearing : ",new_stu)
