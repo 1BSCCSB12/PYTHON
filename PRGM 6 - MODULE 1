@@ -1,0 +1,16 @@
+student = {}
+def stu_det(ID,NAME,AGE):
+    student={ " ID " : ID, " NAME " : NAME, " AGE " : AGE }
+    return " COMPLETED "
+
+def stu_mark(ID,CORE,OVERALL):
+    if ID>0:
+        print(" ID IS CORRECT ")
+    else:
+        print(" ID IS NOT CORRECT ")
+
+    return " FINISHED "
+
+def info(ID,NAME,AGE,CORE,OVERALL):
+    return " EXIT "
+
